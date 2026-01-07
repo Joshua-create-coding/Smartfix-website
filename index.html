@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SmartFix Phone Repair</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <h2>SmartFix</h2>
+    <div>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+        <a href="#location">Location</a>
+    </div>
+</nav>
+
+<div class="hero">
+    <h1>Professional Phone Repair Services</h1>
+    <p>We fix screens, batteries, charging ports, and software issues quickly and affordably.</p>
+    <button onclick="scrollToContact()">Get Good Repair With Us</button>
+</div>
+
+<section id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+        <div class="service-card">
+            <h3>Screen Repair</h3>
+            <p>Cracked or broken screens replaced fast.</p>
+        </div>
+        <div class="service-card">
+            <h3>Battery Replacement</h3>
+            <p>Improve battery life for all phone models.</p>
+        </div>
+        <div class="service-card">
+            <h3>Charging Issues</h3>
+            <p>Fix phones that won’t charge properly.</p>
+        </div>
+        <div class="service-card">
+            <h3>Software Fix</h3>
+            <p>Remove bugs, viruses, and system errors.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <div class="contact-box">
+        <input type="tel" id="phone" placeholder="Your Phone Number">
+        <textarea id="problem" rows="4" placeholder="Describe your phone problem"></textarea>
+        <button onclick="sendMessage()">Send via WhatsApp</button>
+    </div>
+</section>
+
+<section id="location">
+    <h2>Our Location</h2>
+    <div class="map-container">
+        <iframe
+            src="https://www.google.com/maps?q=Nairobi&output=embed"
+            width="100%"
+            height="350"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy">
+        </iframe>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 SmartFix Phone Repair. All rights reserved.</p>
+</footer>
+
+<!-- Floating WhatsApp -->
+<a href="https://wa.me/254791320386" class="whatsapp-float" target="_blank" title="Chat with us on WhatsApp">💬</a>
+
+<!-- Link JS -->
+<script src="script.js"></script>
+</body>
+</html>

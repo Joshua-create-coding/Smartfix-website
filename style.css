@@ -1,0 +1,211 @@
+:root {
+  --primary: #0d6efd;
+  --dark: #1f2933;
+  --light: #f8f9fa;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: var(--light);
+  color: var(--dark);
+  line-height: 1.6;
+}
+
+/* NAVBAR */
+nav {
+  background: white;
+  padding: clamp(10px, 2vw, 20px) clamp(15px, 5vw, 30px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+nav h2 {
+  color: var(--primary);
+  font-size: clamp(1.2rem, 3vw, 1.8rem);
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--dark);
+  margin-left: clamp(10px, 2vw, 20px);
+  font-weight: 500;
+  font-size: clamp(0.9rem, 2vw, 1rem);
+}
+
+/* HERO */
+.hero {
+  background: linear-gradient(to right, #0d6efd, #0a58ca);
+  color: white;
+  padding: clamp(50px, 10vw, 80px) 20px;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: clamp(1.8rem, 5vw, 3rem);
+  margin-bottom: 10px;
+}
+
+.hero p {
+  max-width: 600px;
+  margin: auto;
+  margin-bottom: 25px;
+  font-size: clamp(1rem, 2.5vw, 1.2rem);
+}
+
+.hero button {
+  background: white;
+  color: var(--primary);
+  padding: clamp(10px, 2vw, 15px) clamp(20px, 4vw, 25px);
+  border: none;
+  border-radius: 25px;
+  font-size: clamp(14px, 2vw, 16px);
+  cursor: pointer;
+}
+
+/* SECTIONS */
+section {
+  padding: clamp(30px, 5vw, 60px) 20px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+section h2 {
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+}
+
+/* SERVICES */
+.services {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+.service-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.service-card h3 {
+  color: var(--primary);
+  margin-bottom: 10px;
+  font-size: clamp(1.2rem, 2.5vw, 1.5rem);
+}
+
+.service-card p {
+  font-size: clamp(0.9rem, 2vw, 1rem);
+}
+
+/* CONTACT */
+.contact-box {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  max-width: 500px;
+  margin: auto;
+}
+
+.contact-box input,
+.contact-box textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: clamp(0.9rem, 2vw, 1rem);
+}
+
+.contact-box button {
+  width: 100%;
+  padding: 12px;
+  background: var(--primary);
+  color: white;
+  border: none;
+  font-size: clamp(0.9rem, 2vw, 1rem);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* MAP */
+.map-container {
+  max-width: 1100px;
+  margin: auto;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* FOOTER */
+footer {
+  background: #111;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+/* FLOATING WHATSAPP BUTTON */
+.whatsapp-float {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25d366;
+  color: white;
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  text-decoration: none;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  z-index: 1000;
+}
+
+.whatsapp-float:hover {
+  background: #1ebe5d;
+}
+
+/* RESPONSIVE NAV & HERO FOR SMALL SCREENS */
+@media (max-width: 600px) {
+  nav {
+      flex-direction: column;
+      gap: 10px;
+  }
+
+  .hero h1 {
+      font-size: clamp(1.6rem, 6vw, 2.5rem);
+  }
+
+  .hero p {
+      font-size: clamp(0.9rem, 3vw, 1.1rem);
+  }
+}
+
+.service-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease; /* smooth transition */
+  cursor: pointer; /* makes it feel clickable */
+}
+
+.service-card:hover {
+  transform: translateY(-10px) scale(1.05); /* lift and slightly enlarge */
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2); /* stronger shadow on hover */
+}
