@@ -41,31 +41,45 @@ nav a {
   font-size: clamp(0.9rem, 2vw, 1rem);
 }
 
+.hero {
+    background: linear-gradient(to right, #0d6efd, #0a58ca);
+    color: white;
+    padding: 80px 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    max-width: 600px;
+    margin-bottom: 25px;
+    font-size: 1.1rem;
+}
+
+/* HERO BUTTON */
 .hero button {
     background: white;
     color: var(--primary);
     padding: 12px 25px;
     border: none;
     border-radius: 25px;
-    font-size: 1rem;          /* Use relative size instead of fixed px */
+    font-size: 1.2rem; /* relative size */
     cursor: pointer;
     transition: transform 0.2s;
     width: auto;
-    max-width: 90%;           /* Makes button fit small screens */
+    max-width: 90%;
 }
 
 .hero button:hover {
     transform: scale(1.05);
 }
-
-/* Make button fully responsive on small screens */
-@media (max-width: 600px) {
-    .hero button {
-        font-size: 0.9rem;
-        padding: 10px 20px;
-    }
-}
-
 
 /* SECTIONS */
 section {
@@ -186,10 +200,14 @@ footer {
     }
 
     .hero p {
-        font-size: 0.9rem;
+        font-size: 0.95rem;
+    }
+
+    .hero button {
+        font-size: 1rem;
+        padding: 10px 20px;
     }
 }
-
 
 .service-card {
   background: white;
